@@ -1,10 +1,10 @@
 <div align="center">
 
-# ৬ নং ওয়ার্ড ভোটার অনুসন্ধান
+# ভোটার অনুসন্ধান
 
-### Ward 6 Voter Search — Local-First Android App
+### ভোটার অনুসন্ধান – Voter Search & Print
 
-**ভোটার রেকর্ড খোঁজা, বাংলা PDF থেকে তথ্য তোলা, ডকুমেন্ট তৈরি আর নিরাপদ ব্যাকআপ — সবকিছু নিজের ফোনেই।**
+**ভোটার রেকর্ড খোঁজা, বাংলা PDF থেকে তথ্য তোলা, ডকুমেন্ট তৈরি, প্রিন্ট আর নিরাপদ ব্যাকআপ — সবকিছু নিজের ফোনেই।**
 
 **নির্মাতা:** মোঃ শাকিল
 
@@ -12,30 +12,38 @@
 
 ---
 
+## Download
+
+**সর্বশেষ version: 1.0.0** — [Release v1.0.0 থেকে APK নামান](https://github.com/jubayerhossaingalaxy/ward-6-voter-releases/releases/tag/v1.0.0)
+
+| Version | তারিখ | নোট |
+|---|---|---|
+| 1.0.0 | ২০২৭-০১-০১ | প্রথম public release |
+
+## Install
+
+1. উপরের link থেকে `voter-onusondhan-1.0.0.apk` নামান।
+2. ফাইলে tap করে install করুন। Android "unknown app" সতর্কতা দিলে Settings থেকে এই source-কে অনুমতি দিন।
+3. App খুলে **Gmail/Google account দিয়ে login** করুন।
+
+## Login
+
+- Login শুধুমাত্র **Gmail/Google Sign-In** দিয়ে — app-এর আলাদা password নেই, guest/demo mode নেই।
+- নতুন user-এর ক্ষেত্রে registration request যাবে; admin approve করে role দিলে তবেই access পাওয়া যাবে।
+
 ## অ্যাপটি কী করে
 
-- **ভোটার অনুসন্ধান:** ৬ নং ওয়ার্ডের এলাকা (পদুঘর, উলাক, বাড়ীখালী) অনুযায়ী ভোটার রেকর্ড দ্রুত খোঁজা
+- **ভোটার অনুসন্ধান:** এলাকা (পদুঘর, উলাক, বাড়ীখালী) অনুযায়ী ভোটার রেকর্ড দ্রুত খোঁজা
 - **বাংলা PDF/OCR:** বাংলা PDF থেকে তথ্য তুলে রেকর্ডে যোগ করা
-- **ডকুমেন্ট ও প্রিন্ট:** ভোটার তথ্য, তালিকা ও রসিদ বাংলা হরফে তৈরি ও প্রিন্ট (thermal/A4/label)
+- **ডকুমেন্ট ও প্রিন্ট:** ভোটার তথ্য, তালিকা ও রসিদ বাংলা হরফে তৈরি ও প্রিন্ট (thermal 58/80mm, A4, label)
 - **নিরাপদ ব্যাকআপ:** এনক্রিপ্ট করা ব্যাকআপ ও রিস্টোর
-- **ভূমিকা-ভিত্তিক প্রবেশাধিকার:** Super Admin / Admin / Manager / Data Entry / Viewer
+- **Role-based access:** SUPER_ADMIN, ADMIN, MANAGER, DATA_ENTRY, VIEWER
 
 ## গোপনীয়তা
 
-সব ভোটার রেকর্ড, PDF ও ব্যাকআপ **শুধু আপনার ফোনেই** থাকে (local database)। ক্লাউডে ভোটার রেকর্ড পাঠানো হয় না; অনলাইনে থাকে শুধু ব্যবহারকারী অনুমোদনের ন্যূনতম তথ্য।
-
-## Download
-
-> ⏳ **প্রথম public release এখনো প্রকাশিত হয়নি।**
->
-> Release তৈরি হলে এই repo-র **Releases** অংশ থেকে APK/AAB download করা যাবে। ততদিন এখানে কোনো download link নেই — ভুয়া বা অসম্পূর্ণ build দেওয়া হবে না।
-
-## Version ইতিহাস
-
-| Version | তারিখ | বিবরণ |
-|---|---|---|
-| — | — | প্রথম release অপেক্ষমাণ |
+Voter-এর আসল data, PDF, document ও backup **ফোনের ভেতরেই থাকে** — cloud-এ ওঠে না।
+Firebase-এ শুধু login/verify-এর তথ্য থাকে (user, role, registration request, audit log)।
 
 ---
 
-এই repo-তে শুধু release ফাইল থাকে; source code এখানে নেই।
+*এই repo-তে শুধু release APK/AAB ও এই README থাকে; source code এখানে নেই।*
